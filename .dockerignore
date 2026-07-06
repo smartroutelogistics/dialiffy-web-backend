@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+dist
+coverage
+.env
+.env.*
+.git
+.gitignore
+.vscode
+.idea
+*.md
+test
+config/default.yml
+config/firebase-service-account.json
+deploy
+Dockerfile
+.dockerignore

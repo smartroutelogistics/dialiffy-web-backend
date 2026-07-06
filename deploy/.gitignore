@@ -1,0 +1,14 @@
+# NEVER commit secrets — these are filled on the server only.
+.env
+.env.local
+.env.production
+
+config/default.yml
+config/firebase-service-account.json
+
+# Backups + temporary cert state
+backups/
+certbot-data/
+
+# Generated PDF (regenerate on server with build_guide.py if needed)
+Dialiffy-Hetzner-Deployment-Guide.pdf
